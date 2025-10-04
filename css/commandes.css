@@ -1,0 +1,241 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+    min-height: 100vh;
+    color: #333;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Main Container */
+.main-container {
+    margin-top: 100px;
+    padding: 20px;
+}
+
+.main-container h1 {
+    color: white;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* Alert */
+.alert {
+    padding: 15px 20px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.alert-success {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+/* Commandes Grid */
+.commandes-grid {
+    display: grid;
+    gap: 25px;
+}
+
+.commande-card {
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    border-left: 4px solid #8B4513;
+    transition: transform 0.3s;
+}
+
+.commande-card:hover {
+    transform: translateY(-2px);
+}
+
+.commande-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.commande-info h3 {
+    color: #2C3E50;
+    margin-bottom: 5px;
+}
+
+.commande-date {
+    color: #666;
+    font-size: 14px;
+}
+
+.commande-statut {
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.commande-statut.en_attente {
+    background: #FFF3CD;
+    color: #856404;
+}
+
+.commande-statut.confirmee {
+    background: #D1ECF1;
+    color: #0C5460;
+}
+
+.commande-statut.en_preparation {
+    background: #D4EDDA;
+    color: #155724;
+}
+
+.commande-statut.pret {
+    background: #CCE5FF;
+    color: #004085;
+}
+
+.commande-statut.livree {
+    background: #D1E7DD;
+    color: #0F5132;
+}
+
+.commande-statut.annulee {
+    background: #F8D7DA;
+    color: #721C24;
+}
+
+.commande-details {
+    margin-bottom: 20px;
+}
+
+.detail-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px solid #E9ECEF;
+}
+
+.detail-item:last-child {
+    border-bottom: none;
+}
+
+.detail-label {
+    font-weight: 600;
+    color: #495057;
+}
+
+.detail-value {
+    color: #6C757D;
+}
+
+.detail-value.prix {
+    font-weight: bold;
+    color: #27AE60;
+    font-size: 1.1rem;
+}
+
+.commande-actions {
+    text-align: right;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-align: center;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #8B4513, #A0522D);
+    color: white;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(139, 69, 19, 0.3);
+}
+
+/* No Commandes */
+.no-commandes {
+    text-align: center;
+    padding: 60px 20px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.empty-icon {
+    font-size: 4rem;
+    margin-bottom: 20px;
+    opacity: 0.5;
+}
+
+.no-commandes h2 {
+    color: #8B4513;
+    margin-bottom: 10px;
+}
+
+.no-commandes p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .header .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .nav {
+        justify-content: center;
+    }
+    
+    .commande-header {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .commande-statut {
+        align-self: center;
+    }
+    
+    .commande-actions {
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .detail-item {
+        flex-direction: column;
+        gap: 5px;
+        text-align: center;
+    }
+}
